@@ -1,0 +1,40 @@
+{
+  "team_id": "TEAM-PSY",
+  "pathway_id": "PSY-2",
+  "selected_course": "Precalculus",
+  "selected_level": "Advanced",
+  "teacher_approved_level": true,
+  "state_version": 1,
+  "snapshot_id": "SNAP-001",
+  "base_price": 30.0,
+  "D0": 70,
+  "staff_hours": 25.0,
+  "hours_per_unit": 0.5,
+  "program_seats": 50,
+  "completion_rate": 0.8,
+  "satisfaction_mean": 4.2,
+  "learning_gain_pct": 76.0,
+  "variable_lines": {
+    "facilitator_delivery": 3.0,
+    "materials": 2.0,
+    "survey_processing": 1.0
+  },
+  "fixed_lines": {
+    "venue": 200.0,
+    "software": 100.0,
+    "accessibility": 150.0,
+    "admin": 100.0
+  },
+  "owner_contribution": 5000.0,
+  "equipment_assets": 700.0,
+  "pre_opening_expense": 1300.0,
+  "cash": 3000.0,
+  "loan_debt": 0.0,
+  "processed_run_ids": [],
+  "ledger": [],
+  "campaigns": [],
+  "ai_recommendations": [],
+  "decisions": [],
+  "frozen_assessments": [],
+  "test_orders": []
+}
