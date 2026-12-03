@@ -8,7 +8,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 st.set_page_config(
-    page_title="Career Venture Lab | PSY-2 Study Habits & Wellness Education Studio",
+    page_title="Career Venture Lab Nadja | PSY-2 Study Habits & Wellness Education Studio",
     page_icon="🧠",
     layout="wide"
 )
